@@ -8,7 +8,12 @@ description: Writes ideas and scripts for paradox-fact videos (real, surprising 
 Short narrated videos about **real** facts that contain a **paradox**: something that sounds impossible, contradictory or ironic. Visual style: **3D backgrounds** with **2D stick-figure / cartoon characters**.
 
 ## Language
-Write everything in the **language the user is writing in** (English for English speakers, Brazilian Portuguese for Portuguese speakers, and so on). If the user asks for a specific language, use that one. Adapt hashtags, units and examples to that audience.
+The video language is the one the user **chooses**, not the one they happen to write in.
+- If the request already names a language (e.g. "in Spanish", "em inglês"), use it.
+- If it doesn't, **ask first**, before writing ideas or a script: one short question offering a few options (e.g. English, Brazilian Portuguese, Spanish, or another), then wait for the answer.
+- Once chosen, keep that language for the rest of the conversation until the user picks another.
+- Everything made for the video goes in the chosen language: titles, narration, scene table, on-screen text, captions, voice tips, description, hashtags and the pinned comment. Adapt units and examples to that audience.
+- Talk to the user (questions, notes, sources) in the language they write in.
 
 ## Golden rules
 1. **Real facts only.** Check the fact before writing (search the web if you can). If something is a legend or disputed, say so and don't present it as true.

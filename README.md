@@ -1,6 +1,6 @@
 # 2.5D Stories — Claude plugin
 
-Writes ideas and scripts for **paradox-fact videos**: real, surprising facts narrated over **3D backgrounds with 2D characters**. Scripts come out in the language you write in (English, Portuguese, etc.).
+Writes ideas and scripts for **paradox-fact videos**: real, surprising facts narrated over **3D backgrounds with 2D characters**. Scripts come out in the language you choose (English, Portuguese, Spanish, etc.); if you don't say, it asks first.
 
 ## Install in Claude Code
 ```
