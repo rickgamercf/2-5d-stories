@@ -1,0 +1,11 @@
+{
+  "name": "2-5d-stories",
+  "owner": { "name": "2.5D Stories" },
+  "plugins": [
+    {
+      "name": "2-5d-stories",
+      "source": "./plugins/2-5d-stories",
+      "description": "Script writer for paradox-fact videos: real, surprising facts told with 3D backgrounds and 2D characters."
+    }
+  ]
+}
