@@ -14,7 +14,3 @@ Writes ideas and scripts for **paradox-fact videos**: real, surprising facts nar
 
 ## In the Claude app
 Use the `2-5d-stories.skill` file to add it as a skill.
-
----
-
-🇧🇷 **Português:** o plugin responde no idioma de quem usa. Comandos: `/ideas` e `/script <tema>`.
